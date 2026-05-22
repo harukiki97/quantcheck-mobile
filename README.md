@@ -4,6 +4,7 @@ Kotlin 기반 Android 네이티브 앱입니다. UI는 Jetpack Compose와 Materi
 
 ## 제출 자료
 
+- 프로젝트 정리: [PROJECT_SUMMARY.md](PROJECT_SUMMARY.md)
 - 시연 영상: https://drive.google.com/file/d/1A_0vKe6DdcgHgA43srNA0Y06wDJHHxzC/view?usp=sharing
 - 발표 자료 PDF: https://drive.google.com/file/d/1_XUlPtPixjGzO1fiLwK6KmDdu1rgBvuf/view?usp=sharing
 - 백엔드 API: https://quantcheck-api-salmhueoba-du.a.run.app/api/v1/
